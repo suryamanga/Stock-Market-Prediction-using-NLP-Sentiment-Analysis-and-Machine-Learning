@@ -5,11 +5,15 @@
 __pycache__/
 *.pyc
 
+# ML Models (ignore serialized binary weights if needed, keep folder)
+*.pkl
+
 # Jupyter
 .ipynb_checkpoints/
 
-# VS Code
+# VS Code & IDEs
 .vscode/
 
 # OS files
 .DS_Store
+Thumbs.db
